@@ -1,0 +1,6 @@
+{
+  "latest": "1.3.4",
+  "minimum": "1.3.0",
+  "notes": "- Login no longer freezes the window\n- Cancel button while waiting for ZVault\n- New app icon",
+  "url": "https://drive.google.com/drive/folders/1QUWrOX2xXTmo97KVxnR_K5BkSeHrwfB1?usp=sharing"
+}
